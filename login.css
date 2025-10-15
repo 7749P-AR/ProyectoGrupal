@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(255, 254, 243);
+    font-family: Arial, sans-serif;
+    
+    
+}
+.barra{
+    width: 100%;
+    height: 75px;
+    background-color: rgb(255, 217, 102);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+.formulario{
+    background-color:rgb(116, 167, 244);
+    width: 50%;
+    height: 100%;
+    border-radius: 5px;
+    margin: 25px auto;
+    box-shadow: 5px 10px 106px 1px rgba(88, 87, 87, 0.785);
+    font-family: 'Pangolin',cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.info{
+    width: 75%;
+    ;
+    margin: 100px auto 10px auto;
+    text-align: center;
+    color: rgb(54, 58, 57);
+    font-family: 'Pangolin',cursive;
+    font-size: 20px;
+}
+.logo__logo{
+    width: 50%;
+    height: 200px;
+    margin: 30px auto;
+    align-items: center;  
+}
+.bloque{
+    width: 90%;
+    height: 70%;
+    color: rgb(54, 58, 57);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    font-size: 2em;
+    text-align: center;
+}
+.bloque__input{
+    position: relative;
+    margin: 30px 0px;
+    width: 100%;
+    border-bottom: 2px solid rgb(54, 58, 57) ;
+}
+.bloque__input label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    pointer-events: none;
+    transition: all .5s;
+}
+
+input:focus ~ label, input:valid ~ label{
+    top: -5px;
+}
+
+.bloque__input input{
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: .9em;
+    padding: 0px 35px 0px 5px;
+    color: rgb(54, 58, 57);
+    font-family: 'Pangolin',cursive;
+}
+
+.bloque__input ion-icon{
+    position: absolute;
+    right: 8px;
+    font-size: 1.3em;
+    top: 20px;
+}
+.bloque__recordar{
+    display: flex;
+    justify-content: center;
+    font-size: 1.3em;
+}
+.bloque__recordar  a{
+    color: rgb(54, 58, 57);
+    text-decoration: none;
+    margin-left:5px ;
+}
+.bloque__recordar  a:hover{
+    text-decoration: underline;
+}
+button{
+    width: 100%;
+    height: 40px;
+    margin-top: 30px;
+    border-radius: 40px;
+    background: rgb(62, 186, 78);
+    color: rgb(51,67,91);
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 1.3em;
+    font-family:'Pangolin',cursive;
+    font-weight: 600;
+    transition: .5s;
+}
+
+button:hover{
+    background: rgb(71, 91, 178);
+    color: rgb(46, 65, 63);
+    transform: scale(1.05);
+    border: solid;
+}
+.txtregistrar:hover{
+    color: rgb(205, 203, 203);
+}
+button:focus{
+    background: rgb(216, 255, 250);
+    color: rgb(51,67,91); 
+
+}
+a{
+    text-decoration: none;
+    color: rgb(51,67,91);
+}
+.inferiorcontact{
+    background: url(fondocontactos.jpg);
+    background-size: 100% 100%;
+    width: 400px;
+    height: 90px;
+    margin-top: 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+.inferiorcontact:hover{
+    color: rgb(237, 236, 236);
+}
+
+
+

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="P2.css" />
+        <title>I.E.I Pedro Sanchez Gavidea</title>
+    </head>
+    <style>
+        .barra {
+            display: flex;
+            justify-content: space-around;
+            padding-bottom: -10px;
+        }
+        img {
+            width: 110px;
+        }
+        h2 {
+            font-size: 25px;
+        }
+    </style>
+    <body>
+        <header>
+            <div class="barra">
+                <img src="/imagenes/logopsg.png" alt="" />
+                <h2>I.E.I SANCHEZ GAVIDEA - E32013</h2>
+            </div>
+        </header>
+        <div class="contenedor">
+            <div class="cuadro">
+                <h2>Lucia N. Torres</h2>
+                <div class="botones">
+                    <div class="grado">
+                        <label for="grado">Grado:</label>
+                        <button style="border-radius: 7px">3° Sec.</button>
+                        <button style="border-radius: 7px">4° Sec.</button>
+                        <button style="border-radius: 7px">5° Sec.</button>
+                    </div>
+                    <div class="seccion">
+                        <label for="seccion">Sección:</label>
+                        <button style="border-radius: 7px">A</button>
+                        <button style="border-radius: 7px">B</button>
+                        <button style="border-radius: 7px">C</button>
+                        <button style="border-radius: 7px">D</button>
+                        <button style="border-radius: 7px">E</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formulario">
+                <h2>Registro de Asistencia</h2>
+                <div class="fechas">
+                    <form>
+                        <label class="DD" for="fecha">Fecha:</label>
+                        <input type="date" id="fecha" name="fecha" />
+                        <button style="border-radius: 10px">
+                            <a href="proyectoP2.html">GUARDAR</a>
+                        </button>
+                    </form>
+                </div>
+                <div class="container">
+                    <table>
+                        <tr>
+                            <th>NOMBRE</th>
+                            <th>APELLIDOS</th>
+                            <th>ASISTENCIA</th>
+                        </tr>
+                        <tr>
+                            <td>Jarol</td>
+                            <td>Carrillo</td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">...</option>
+                                    <option value="">PRESENTE</option>
+                                    <option value="">AUSENTE</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Mayte</td>
+                            <td>Arias</td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">...</option>
+                                    <option value="">PRESENTE</option>
+                                    <option value="">AUSENTE</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Piero</td>
+                            <td>Abal</td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">...</option>
+                                    <option value="">PRESENTE</option>
+                                    <option value="">AUSENTE</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Joan</td>
+                            <td>Mallqui</td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">...</option>
+                                    <option value="">PRESENTE</option>
+                                    <option value="">AUSENTE</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Daiel</td>
+                            <td>Papa</td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">...</option>
+                                    <option value="">PRESENTE</option>
+                                    <option value="">AUSENTE</option>
+                                </select>
+                            </td>
+                        </tr>
+                    </table>
+                    <div class="button-container">
+                        <button>
+                            <a href="proyectoP6.html">OBSERVACIONES</a>
+                        </button>
+                        <button><a href="asistencias.html">EDITAR</a></button>
+                        <button><a href="index.html">SALIR</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
